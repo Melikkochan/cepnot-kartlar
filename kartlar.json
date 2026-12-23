@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "version": 1,
+  "cards": [
+    {
+      "id": "ISYE431-1",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "LAN",
+        "LAN nedir? İnternet gerekir mi?",
+        "Local Area Network yakın cihazları bağlar. Aynı alt ağdaki cihazlar switch üzerinden doğrudan haberleşir. Kablolu LAN için internet veya Wi-Fi gerekmez."
+      ]
+    },
+    {
+      "id": "ISYE431-2",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "LAN",
+        "Experiment 3’te hangi adresler vardı?",
+        "PC ve laptoplar 192.168.10.1–6, switch yönetim adresleri .10 ve .11. Maske 255.255.0.0 (/16). Aynı alt ağda gateway boş."
+      ]
+    },
+    {
+      "id": "ISYE431-3",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "LAN",
+        "İlk ping neden zaman aşımına uğrayabilir?",
+        "PC, hedefin MAC adresini öğrenmek için ARP isteği yayınlar. Yanıtı ARP cache içinde tutar. Sonraki pingler bu kaydı kullanabilir."
+      ]
+    },
+    {
+      "id": "ISYE431-4",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "LAN",
+        "Switch ve router arasındaki fark nedir?",
+        "Switch aynı LAN içinde çerçeveleri MAC adresine göre iletir. Router farklı IP ağları arasında paket yönlendirir."
+      ]
+    },
+    {
+      "id": "ISYE431-5",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "LAN",
+        "Experiment 3’ü çiz",
+        "İki switch birbirine bağlı. Her birine iki PC ve bir laptop bağla. Router yok."
+      ]
+    },
+    {
+      "id": "ISYE431-6",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "LAN ile WAN nasıl ayrılır?",
+        "Wide Area Network uzak LAN’ları birbirine bağlar. Deneyde üç şehirde üç farklı LAN ve her şehirde bir router var."
+      ]
+    },
+    {
+      "id": "ISYE431-7",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "Cloud neyi temsil eder?",
+        "Service provider’s infrastructure. Şehirler arasındaki trafiği taşıyan servis sağlayıcı ağıdır."
+      ]
+    },
+    {
+      "id": "ISYE431-8",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "Frame Relay ve DLCI nedir?",
+        "Frame Relay sanal devrelerle ağları bağlayan bir WAN teknolojisidir. DLCI (Data Link Connection Identifier) sanal devreyi yerel olarak tanımlar."
+      ]
+    },
+    {
+      "id": "ISYE431-9",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "VPN neden kullanılır?",
+        "Virtual Private Network. Şirketler şubeler arası trafiği korumak için şifreli VPN tünelleri kullanabilir."
+      ]
+    },
+    {
+      "id": "ISYE431-10",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "Static route neden gerekiyor?",
+        "Router uzak LAN’lara hangi sonraki adres üzerinden ulaşacağını bilmelidir. Ping için dönüş yolu da gerekir. Deneyde her router’a iki uzak LAN için rota eklenir."
+      ]
+    },
+    {
+      "id": "ISYE431-11",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "Default gateway nedir?",
+        "Başka ağlara giden paketlerin gönderildiği yerel router arayüzüdür. Girne’de laptop 192.168.1.2, gateway 192.168.1.1."
+      ]
+    },
+    {
+      "id": "ISYE431-12",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "WAN",
+        "Experiment 4’ü çiz",
+        "Üstte bir Cloud, altında üç ayrı kol. Her kolda router, switch ve laptop. Soldan sağa Girne, Lefkoşa, Mağusa."
+      ]
+    },
+    {
+      "id": "ISYE431-13",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "DHCP mi static IP mi?",
+        "Dynamic Host Configuration Protocol istemciye otomatik IP yapılandırması sağlar. Static IP elle girilir. DHCP elle giriş hatalarını azaltır."
+      ]
+    },
+    {
+      "id": "ISYE431-14",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "DORA sırası nedir?",
+        "Discover → Offer → Request → Acknowledge. İstemci arar, sunucu teklif eder, istemci ister, sunucu onaylar."
+      ]
+    },
+    {
+      "id": "ISYE431-15",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "DHCP failed. APIPA is being used ne demek?",
+        "DHCP yanıtı yoksa APIPA etkin PC kendine 169.254.x.x adresi atar. Yalnızca yerel bağlantıda çalışır. Deneyde henüz DHCP havuzu yoktu."
+      ]
+    },
+    {
+      "id": "ISYE431-16",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "network ve default-router ne ayarlar?",
+        "network havuzun alt ağını ve maskesini belirler. default-router istemcilere bildirilecek varsayılan ağ geçidini belirler."
+      ]
+    },
+    {
+      "id": "ISYE431-17",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "DNS neden 0.0.0.0 görünüyor?",
+        "Havuzda DNS bilgisi yok. Örneğin dns-server 8.8.8.8 eklenip istemcinin kirası yenilenir."
+      ]
+    },
+    {
+      "id": "ISYE431-18",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "IP alan PC diğer LAN’a neden ping atamıyor?",
+        "DHCP çalışıyor ancak uzak LAN rotaları eksik. Her iki router’a karşı LAN için static route eklenmeli."
+      ]
+    },
+    {
+      "id": "ISYE431-19",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "Experiment 5’te gateway adresleri neydi?",
+        "Sol LAN 192.168.1.100, sağ LAN 192.168.2.100. İki LAN da /24. Routerlar arası bağlantı 10.0.0.1 ve 10.0.0.2."
+      ]
+    },
+    {
+      "id": "ISYE431-20",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "Experiment 5’i çiz",
+        "İki router birbirine doğrudan bağlı. Her router’ın altında bir switch, her switch’in altında üç PC var."
+      ]
+    },
+    {
+      "id": "CMPE415-1",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Mantık bağlaçları",
+        "AND ve OR",
+        "P ∧ Q için ikisi de doğru olmalı. P ∨ Q için en az birinin doğru olması yeterli. ¬P doğruluk değerini tersine çevirir."
+      ]
+    },
+    {
+      "id": "CMPE415-2",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Mantık bağlaçları",
+        "⇒ ve ⇔ farkı",
+        "P ⇒ Q yalnızca P doğru, Q yanlışken yanlıştır. P ⇔ Q iki taraf aynı doğruluk değerindeyse doğrudur."
+      ]
+    },
+    {
+      "id": "CMPE415-3",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Models",
+        "Semboller nasıl sayılır?",
+        "Her oyuncunun seçenek sayılarını topla. 2 oyuncu ve 3 seçenek için 6 seçim sembolü var. WinA ve WinB de sorulursa 8 olur."
+      ]
+    },
+    {
+      "id": "CMPE415-4",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Models",
+        "Total, legal ve illegal",
+        "n sembol için 2ⁿ atama var. Her oyuncu bağımsız olarak bir seçenek seçiyorsa seçenek sayılarını çarp. Örnekte 64 toplam, 9 geçerli, 55 geçersiz."
+      ]
+    },
+    {
+      "id": "CMPE415-5",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Exactly One",
+        "At least one",
+        "A en az birini seçsin diye O_A ∨ T_A ∨ H_A yazılır."
+      ]
+    },
+    {
+      "id": "CMPE415-6",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Exactly One",
+        "At most one",
+        "¬(O_A ∧ T_A) ∧ ¬(O_A ∧ H_A) ∧ ¬(T_A ∧ H_A). Bütün yasaklar geçerli olmalı, aralarına ∧ gelir."
+      ]
+    },
+    {
+      "id": "CMPE415-7",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Exactly One",
+        "Kaç sentence gerekir?",
+        "Her oyuncu için 1 + n(n−1)/2. Üç seçenek için 4, iki oyuncu için toplam 8 ayrı kural."
+      ]
+    },
+    {
+      "id": "CMPE415-8",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Matching Coins",
+        "A aynı seçimlerde kazanıyorsa",
+        "WinA ⇔ ((H_A ∧ H_B) ∨ (T_A ∧ T_B)). Her parantezde iki farklı oyuncu var."
+      ]
+    },
+    {
+      "id": "CMPE415-9",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Matching Coins",
+        "B farklı seçimlerde kazanıyorsa",
+        "WinB ⇔ ((H_A ∧ T_B) ∨ (T_A ∧ H_B)). B kazandı ve A Heads seçtiyse B Tails seçmiştir."
+      ]
+    },
+    {
+      "id": "CMPE415-10",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Matching Coins",
+        "Truth table",
+        "HH → A, HT → B, TH → B, TT → A. Dört durum eşit olasılıklıysa her oyuncu 2/4 olasılıkla kazanır."
+      ]
+    },
+    {
+      "id": "CMPE415-11",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Odds and Evens",
+        "Çift ve tek toplam",
+        "1, 2, 3 seçeneklerinde toplam çiftse A kazanır. İki tek veya iki çift sayı toplamı çifttir. 9 geçerli satırın 5’inde A, 4’ünde B kazanır."
+      ]
+    },
+    {
+      "id": "CMPE415-12",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "Odds and Evens",
+        "Inference",
+        "B kazandı ve A iki gösterdi. Toplam tek olmalı. B bir veya üç gösterdi. (WinB ∧ T_A) ⇒ (O_B ∨ H_B)."
+      ]
+    },
+    {
+      "id": "CMPE415-13",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL temelleri",
+        "Predicate ve function",
+        "Student(Ali) doğru veya yanlıştır. FatherOf(Ali) bir kişiyi belirtir. Doctor(FatherOf(Ali)) Ali’nin babasının doktor olduğunu söyler."
+      ]
+    },
+    {
+      "id": "CMPE415-14",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL temelleri",
+        "All ve some",
+        "All students are smart. ∀x (Student(x) ⇒ Smart(x)). Some students are smart. ∃x (Student(x) ∧ Smart(x))."
+      ]
+    },
+    {
+      "id": "CMPE415-15",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL temelleri",
+        "No ve not all",
+        "No student is lazy. ¬∃x (Student(x) ∧ Lazy(x)). Not all students are lazy. ∃x (Student(x) ∧ ¬Lazy(x))."
+      ]
+    },
+    {
+      "id": "CMPE415-16",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İki değişkenli FOL",
+        "Every student reads some book.",
+        "∀x (Student(x) ⇒ ∃y (Book(y) ∧ Reads(x,y))). Her öğrencinin okuduğu kitap farklı olabilir."
+      ]
+    },
+    {
+      "id": "CMPE415-17",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İki değişkenli FOL",
+        "There is a book that every student reads.",
+        "∃x (Book(x) ∧ ∀y (Student(y) ⇒ Reads(y,x))). Aynı kitabı herkes okuyor. Okuyan y, kitap x."
+      ]
+    },
+    {
+      "id": "CMPE415-18",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İki değişkenli FOL",
+        "Some students do not read any book.",
+        "∃x (Student(x) ∧ ¬∃y (Book(y) ∧ Reads(x,y))). En az bir öğrenci hiçbir kitap okumaz."
+      ]
+    },
+    {
+      "id": "CMPE415-19",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İki değişkenli FOL",
+        "No student loves any teacher.",
+        "¬∃x (Student(x) ∧ ∃y (Teacher(y) ∧ Loves(x,y))). Böyle bir öğrenci ve öğretmen ikilisi yoktur."
+      ]
+    },
+    {
+      "id": "ISYE431-21",
+      "course": "ISYE431 · Bilgisayar Ağları",
+      "card": [
+        "DHCP",
+        "Hangi taraf hangi DORA mesajını gönderir?",
+        "İstemci Discover ve Request gönderir. DHCP sunucusu Offer ve ACK gönderir."
+      ]
+    }
+  ]
+}
