@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "ISYE431-1",
@@ -549,6 +549,780 @@
         "FOL → İngilizce",
         "Teaches(Ahmet, CPE415) ∧ ∀x (Takes(x, CPE415) ⇒ Respects(x, Ahmet))",
         "Ahmet teaches CPE415, and everyone who takes CPE415 respects Ahmet.\n\nÖnce sabitlerle kurulan cümleyi çevir. ∧ için and kullanıp genel kuralı ekle."
+      ]
+    },
+    {
+      "id": "CMPE424-1",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "Database ve DBMS arasındaki fark nedir?",
+        "Database düzenli veri koleksiyonudur. DBMS bu veriyi saklayan, sorgulayan ve yöneten yazılımdır. SQL Server bir DBMS örneğidir."
+      ]
+    },
+    {
+      "id": "CMPE424-2",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "Table, row ve column nasıl ayrılır?",
+        "Students tablosunda her satır bir öğrenci kaydıdır (record). Name ve Age birer sütundur (field)."
+      ]
+    },
+    {
+      "id": "CMPE424-3",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "Primary key ne işe yarar?",
+        "Her satırı benzersiz tanımlar. Aynı adı taşıyan öğrencileri StudentID ayırır. Primary key boş olamaz."
+      ]
+    },
+    {
+      "id": "CMPE424-4",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "Foreign key tekrar edebilir mi?",
+        "Evet. Students.TeacherID, Teachers.TeacherID alanına bağlanabilir. Birden fazla öğrencinin öğretmeni aynı olabilir."
+      ]
+    },
+    {
+      "id": "CMPE424-5",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "1:1, 1:N ve M:N ilişkileri",
+        "Bir öğrenciye tek profil → 1:1. Bir danışmana çok öğrenci → 1:N. Öğrenciler ve dersler → M:N. Sonuncusu için Enrollment gibi ara tablo kullanılır."
+      ]
+    },
+    {
+      "id": "CMPE424-6",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "CREATE TABLE ve INSERT INTO",
+        "CREATE TABLE Students (ID INT PRIMARY KEY, Name NVARCHAR(50));\nINSERT INTO Students (ID, Name) VALUES (1, 'Ali');\nİlki tabloyu oluşturur, ikincisi kayıt ekler."
+      ]
+    },
+    {
+      "id": "CMPE424-7",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "SELECT ve WHERE nasıl kullanılır?",
+        "SELECT Name FROM Students WHERE Age >= 18;\n18 yaş ve üzerindekilerin yalnızca adlarını getirir. SELECT * tüm sütunları seçer."
+      ]
+    },
+    {
+      "id": "CMPE424-8",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "BETWEEN sınırları içerir mi?",
+        "WHERE Age BETWEEN 18 AND 22 koşulu hem 18’i hem 22’yi kapsar. Age > 18 AND Age < 22 ikisini de dışarıda bırakır."
+      ]
+    },
+    {
+      "id": "CMPE424-9",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "UPDATE, DELETE ve DROP farkı",
+        "UPDATE satırdaki değeri değiştirir. DELETE satır siler. DROP TABLE tabloyu yapısıyla kaldırır. UPDATE ve DELETE için WHERE yoksa tüm satırlar etkilenir."
+      ]
+    },
+    {
+      "id": "CMPE424-10",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "01 · Database",
+        "C# ile kayıt eklerken hangi nesne ne yapar?",
+        "SqlConnection bağlantıyı açar. SqlCommand sorguyu taşır. Parametreler değerleri SQL metninden ayrı tutar. ExecuteNonQuery() INSERT gibi satır kümesi döndürmeyen komutları çalıştırır."
+      ]
+    },
+    {
+      "id": "CMPE424-11",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Class ile object farkı",
+        "Class bir şablondur. Object o sınıftan üretilen örnektir. Student s1 = new Student(); satırında Student sınıf, s1 nesneye erişen değişkendir."
+      ]
+    },
+    {
+      "id": "CMPE424-12",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Attribute ve behavior farkı",
+        "Name ve Age nesnenin verileridir. Study() ve ShowInfo() nesnenin yapabildiği işlemlerdir. Bunlar metotlarla tanımlanır."
+      ]
+    },
+    {
+      "id": "CMPE424-13",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "OOP’nin dört temel ilkesi",
+        "Encapsulation, abstraction, inheritance ve polymorphism. Sırasıyla erişimi denetleme, ayrıntıları gizleme, kalıtım ve çok biçimlilik."
+      ]
+    },
+    {
+      "id": "CMPE424-14",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Encapsulation örneği",
+        "Age alanına doğrudan yazmayı sınırla. Değişikliği kontrol eden bir property ile negatif yaş girilmesini önle."
+      ]
+    },
+    {
+      "id": "CMPE424-15",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Abstraction örneği",
+        "Kullanıcı Save() çağırır. Dosyanın nasıl açılıp yazıldığını bilmesi gerekmez. Arayüz gerekli işlemi gösterir."
+      ]
+    },
+    {
+      "id": "CMPE424-16",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "class Student : Person ne demek?",
+        "Person temel sınıf (base class), Student türetilmiş sınıftır (derived class). Student erişilebilir ortak üyeleri kullanabilir ve StudentID ekleyebilir."
+      ]
+    },
+    {
+      "id": "CMPE424-17",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Polymorphism nedir?",
+        "Aynı çağrı farklı nesnelerde farklı davranabilir. MakeSound() çağrısına Cat miyavlayarak, Dog havlayarak karşılık verir."
+      ]
+    },
+    {
+      "id": "CMPE424-18",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Overloading ne zaman seçilir?",
+        "Compile time. Add(int a, int b) ve Add(int a, int b, int c) aynı adı taşır. Derleyici uygun imzayı argümanlara göre seçer."
+      ]
+    },
+    {
+      "id": "CMPE424-19",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Overriding nasıl çalışır?",
+        "Temel sınıfta virtual olarak tanımlanan metot, alt sınıfta aynı imzayla override edilir. Çalışacak sürüm çalışma anında nesneye göre belirlenir."
+      ]
+    },
+    {
+      "id": "CMPE424-20",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "02 · OOP",
+        "Çıktı sorusu · Animal a = new Cat();",
+        "a.MakeSound(); çağrısında Cat metodu override etmişse Cat sürümü çalışır. Referans tipi Animal, gerçek nesne tipi Cat."
+      ]
+    },
+    {
+      "id": "CMPE424-21",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "AI, ML ve Deep Learning",
+        "AI geniş alandır. ML veriden örüntü öğrenen AI yöntemlerini kapsar. Deep Learning çok katmanlı sinir ağları kullanan bir ML alt alanıdır."
+      ]
+    },
+    {
+      "id": "CMPE424-22",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Traditional programming ile ML farkı",
+        "Klasik yaklaşımda kuralları programcı yazar. ML’de eğitim algoritması örneklerden bir model öğrenir. Örneğin spam filtresi tek bir kelimeye bağlı kalmaz."
+      ]
+    },
+    {
+      "id": "CMPE424-23",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "ANI, AGI ve ASI",
+        "ANI belirli görevlerde uzmanlaşır. AGI farklı alanlarda genel insan düzeyi yetenek fikridir. ASI insan düzeyini aşan genel zekâ varsayımıdır."
+      ]
+    },
+    {
+      "id": "CMPE424-24",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Supervised learning",
+        "Eğitim örneklerinde girdi ve doğru çıktı birlikte verilir. Geçmiş evlerin özellikleri ve satış fiyatlarıyla fiyat tahmini öğrenmek buna örnektir."
+      ]
+    },
+    {
+      "id": "CMPE424-25",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Unsupervised learning",
+        "Hedef etiketleri verilmez. Model verideki yapıyı arar. Benzer müşterileri kümelere ayırmak clustering örneğidir."
+      ]
+    },
+    {
+      "id": "CMPE424-26",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Reinforcement learning",
+        "Agent bir eylem seçer, ortamdan ödül ve yeni durum alır. Amaç uzun vadede toplam ödülü artıran davranışı öğrenmektir."
+      ]
+    },
+    {
+      "id": "CMPE424-27",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Classification mı regression mı?",
+        "Geçti veya kaldı → classification. Sınav puanı tahmini → regression. 0 ve 1 sınıf koduysa sonuç yine classification olur."
+      ]
+    },
+    {
+      "id": "CMPE424-28",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Feature ve target",
+        "X giriş özelliklerini, y tahmin edilecek hedefi temsil eder. Bir satır bir örnek, her özellik ayrı bir sütundur."
+      ]
+    },
+    {
+      "id": "CMPE424-29",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Logistic Regression ne tahmin eder?",
+        "İkili sınıflandırmada pozitif sınıf olasılığını tahmin eder. 0,5 eşiğinde 0,82 → sınıf 1. Adında regression olsa da sınıflandırmada kullanılır."
+      ]
+    },
+    {
+      "id": "CMPE424-30",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "03 · AI and ML",
+        "Data cleaning neden gerekli?",
+        "Eksik değerleri, yanlış veri tiplerini ve tutarsız biçimleri düzelt. Örneğin metin olarak okunan CGPA’yı sayıya dönüştür, dönüşmeyen kayıtları kontrol et."
+      ]
+    },
+    {
+      "id": "CMPE424-31",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Ev fiyatı hangi problem türüdür?",
+        "Fiyat sürekli sayısal bir hedef olduğu için supervised regression. Satış fiyatı bilinen evler eğitim örnekleridir."
+      ]
+    },
+    {
+      "id": "CMPE424-32",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Pandas, NumPy ve scikit-learn",
+        "Pandas tablo ve CSV işlemlerini, NumPy sayısal dizileri, scikit-learn veri ayırma, model eğitimi ve değerlendirmeyi sağlar."
+      ]
+    },
+    {
+      "id": "CMPE424-33",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "CSV dosyasını nasıl inceleriz?",
+        "df = pd.read_csv('house_prices.csv')\ndf.head() ilk satırları, df.isna().sum() her sütunun eksik değer sayısını gösterir."
+      ]
+    },
+    {
+      "id": "CMPE424-34",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Imputation nedir?",
+        "Eksik bir özelliği örneğin sütun ortalamasıyla doldurmaktır. Veri sızıntısını önlemek için ortalamayı eğitim kümesinden hesapla."
+      ]
+    },
+    {
+      "id": "CMPE424-35",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Eksik değer fiyat sütunundaysa?",
+        "Slaytta ortalama ile doldurma gösteriliyor. Gerçek tahminde fiyat hedefse, etiketsiz evi ayrı tutup fiyatını modelle tahmin et. Uydurulan fiyatı gerçek test sonucu sayma."
+      ]
+    },
+    {
+      "id": "CMPE424-36",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Train–test split neden yapılır?",
+        "Model eğitim verisinden öğrenir. Daha önce görmediği test verisiyle genelleme ölçülür. 100 örnekte test_size=0.2 → 80 eğitim ve 20 test."
+      ]
+    },
+    {
+      "id": "CMPE424-37",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Linear Regression nasıl tahmin yapar?",
+        "Tek özellikte ŷ = w·x + b. Örneğin w = 3 ve b = 10 ise x = 20 için tahmin 70 olur. Katsayıları model eğitimde öğrenir."
+      ]
+    },
+    {
+      "id": "CMPE424-38",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "fit() ve predict() sırası",
+        "model.fit(X_train, y_train) ile öğren. Ardından model.predict(X_test) ile tahmin et. y_test gerçek cevapları içerir ve değerlendirmede kullanılır."
+      ]
+    },
+    {
+      "id": "CMPE424-39",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "MAE nasıl hesaplanır?",
+        "Mean Absolute Error = mutlak hataların ortalaması. Gerçek değerler 100 ve 150, tahminler 90 ve 170 ise MAE = (10 + 20) / 2 = 15."
+      ]
+    },
+    {
+      "id": "CMPE424-40",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "04 · Training a Machine Learning Model",
+        "Yeni ev için hangi girdiler gerekir?",
+        "Eğitimdeki özellikleri aynı sırada, aynı birimlerle ve aynı ön işlemlerle ver. Yeni evin gerçek fiyatı predict() girdisi değildir."
+      ]
+    },
+    {
+      "id": "CMPE424-41",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Software bug nasıl fark edilir?",
+        "Beklenen ve gerçekleşen davranışı karşılaştır. Geçersiz şifreyi kabul etmek ve geçerli şifreyi reddetmek iki ayrı hatadır."
+      ]
+    },
+    {
+      "id": "CMPE424-42",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Testing ne zaman başlar?",
+        "Gereksinimler incelenirken bile başlar. Belirsiz bir kuralı kod yazılmadan fark etmek erken test örneğidir."
+      ]
+    },
+    {
+      "id": "CMPE424-43",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Testing ne zaman biter?",
+        "Planlanan kapsam, kritik hatalar, kalan risk ve çıkış kriterleri değerlendirilir. Testlerin geçmesi yazılımda hiç hata kalmadığını kanıtlamaz."
+      ]
+    },
+    {
+      "id": "CMPE424-44",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "STLC adımlarını sırala",
+        "1. Test Planning\n2. Test Design\n3. Test Environment Setup\n4. Test Execution\n5. Test Reporting\n6. Test Closure"
+      ]
+    },
+    {
+      "id": "CMPE424-45",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Defect ve bug nasıl ayrılıyor?",
+        "Dersin ayrımında defect beklenen davranıştan sapma, bug bunun uygulamadaki nedenidir. Örneğin yanlış toplam bir belirti, yanlış operatör kod hatasıdır."
+      ]
+    },
+    {
+      "id": "CMPE424-46",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Login test case nasıl yazılır?",
+        "Girdi, adımlar, beklenen sonuç ve gerçek sonucu yaz. Doğru şifreyle erişim beklenir. Yanlış şifreyle erişim reddedilmelidir."
+      ]
+    },
+    {
+      "id": "CMPE424-47",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "Unit, integration ve system test",
+        "Unit tek metodu, integration bileşenlerin birlikte çalışmasını, system uygulamanın tamamını uçtan uca sınar."
+      ]
+    },
+    {
+      "id": "CMPE424-48",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "TestNG ve JUnit nedir?",
+        "Java test framework’leridir. @Test bir test metodunu işaretler. Test çalıştırıcısı bu metotları bulur ve çalıştırır."
+      ]
+    },
+    {
+      "id": "CMPE424-49",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "assertTrue ve assertFalse",
+        "assertTrue(loginOK) koşul doğruysa geçer. assertFalse(loginOK) yanlışsa geçer. Yanlış şifre testinde girişin reddedilmesini kontrol et."
+      ]
+    },
+    {
+      "id": "CMPE424-50",
+      "course": "CMPE424 · Desktop Applications",
+      "card": [
+        "05 · Software Testing",
+        "assertEquals argüman sırası",
+        "TestNG’de assertEquals(actual, expected), JUnit’te assertEquals(expected, actual). Örneğin JUnit için assertEquals(5, add(2,3))."
+      ]
+    },
+    {
+      "id": "APSC123-1",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "AI hangi beş alanda kullanılır?",
+        "Computer vision, natural language processing, speech, robotics ve structured data. Girdinin görüntü, metin, ses, sensör veya tablo oluşuna bak."
+      ]
+    },
+    {
+      "id": "APSC123-2",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "Classification, detection, segmentation",
+        "Görüntüde kedi var → classification. Kedinin çevresine kutu çiz → detection. Kedinin her pikselini işaretle → segmentation. Videoda aynı kediyi izle → tracking."
+      ]
+    },
+    {
+      "id": "APSC123-3",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "NLP görevlerini ayır",
+        "Sentiment analysis yorumun duygusunu belirler. Named entity recognition kişi, yer ve kurum adlarını bulur. Retrieval ilgili belgeyi getirir."
+      ]
+    },
+    {
+      "id": "APSC123-4",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "Speech görevleri",
+        "Ne söylendi → speech recognition. Kim konuştu → speaker identification. Tetikleyici kelime duyuldu mu → wake word detection. Metni seslendir → text-to-speech."
+      ]
+    },
+    {
+      "id": "APSC123-5",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "Robot nasıl hareket eder?",
+        "Perception çevreyi algılar. Planning izlenecek yolu belirler. Control motorlara komut verir ve hareketi düzeltir."
+      ]
+    },
+    {
+      "id": "APSC123-6",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "07 · Seeing and Reading",
+        "Transfer learning neden kullanılır?",
+        "Önceden eğitilmiş bir modeli yeni göreve uyarlarız. Örneğin genel görsellerle eğitilen bir modeli az sayıda etiketli çiçek fotoğrafıyla özelleştirebiliriz."
+      ]
+    },
+    {
+      "id": "APSC123-7",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "Goldilocks yaklaşımı",
+        "Aşırı güven hatalı sistemlerin erken kullanılmasına, aşırı şüphe faydalı fırsatların kaçmasına yol açar. Yeteneği gerçek görev üzerinde ölç."
+      ]
+    },
+    {
+      "id": "APSC123-8",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "Black box problemi",
+        "Bir model doğru tahmin yapabilir ama kararın nedenini açıklamak zor olabilir. Açıklanabilirlik güven, hesap verebilirlik ve hatayı düzeltmek için önemlidir."
+      ]
+    },
+    {
+      "id": "APSC123-9",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "Bias hangi dört noktada oluşur?",
+        "Historical data, sampling, labeling ve deployment. Geçmiş eşitsizlikler, eksik temsil, tutarsız etiketler ve yanlış kullanım ortamı sonuçları etkiler."
+      ]
+    },
+    {
+      "id": "APSC123-10",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "Bias nasıl azaltılır?",
+        "Temsili genişlet, modelde yanlılığı azaltan yöntemler kullan, sonuçları gruplara göre denetle ve ekipte farklı bakış açılarına yer ver."
+      ]
+    },
+    {
+      "id": "APSC123-11",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "Yüksek doğruluk her grupta başarı demek mi?",
+        "Hayır. 90 kişilik grupta 90, 10 kişilik grupta 0 başarı, toplamda %90 doğruluk verir. Alt grupları ayrıca incele."
+      ]
+    },
+    {
+      "id": "APSC123-12",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "08 · A Realistic View of AI",
+        "AI işlerin hangi kısmını değiştirir?",
+        "Bir mesleği görevlere ayır. Örneğin rapor taslağı hazırlamak otomatikleşebilirken son değerlendirme ve sorumluluk insanda kalabilir."
+      ]
+    },
+    {
+      "id": "APSC123-13",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "Synthetic media ve deepfake",
+        "Yapay üretilen veya değiştirilen ses, görüntü ve video synthetic media kapsamındadır. Deepfake gerçek bir kişinin görünüşünü veya sesini taklit edebilir."
+      ]
+    },
+    {
+      "id": "APSC123-14",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "Detection, provenance ve disclosure",
+        "Detection sonradan inceleme yapar. Provenance içeriğin kaynağını ve geçmişini gösterir. Disclosure üretimde AI kullanıldığını açıklar."
+      ]
+    },
+    {
+      "id": "APSC123-15",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "Ses tanıdık geliyorsa güvenilir mi?",
+        "Tek başına ses yeterli kanıt değildir. Acil bir talebi önceden bildiğin başka bir iletişim kanalıyla doğrula."
+      ]
+    },
+    {
+      "id": "APSC123-16",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "Surveillance ve manufactured opinion",
+        "Gözetimde amaç, denetim ve itiraz hakkı önemlidir. Yapay biçimde çoğaltılan benzer yorumlar ise geniş bir toplumsal uzlaşma izlenimi yaratabilir."
+      ]
+    },
+    {
+      "id": "APSC123-17",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "Development ladder ve leapfrogging",
+        "Tarım → üretim → bilgi yoğun hizmetler geleneksel gelişim sırasıdır. Leapfrogging, yeni teknolojiyle bazı aşamaları atlayabilme fikridir."
+      ]
+    },
+    {
+      "id": "APSC123-18",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "09 · Adverse Uses of AI",
+        "AI + X yaklaşımı",
+        "X kendi uzmanlık alanındır. Örneğin mühendislik bilgini koruyup AI çıktısını test etme becerisi eklemek, yalnızca araç kullanımını öğrenmekten daha kapsamlıdır."
+      ]
+    },
+    {
+      "id": "APSC123-19",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Generative AI ne üretir?",
+        "Bir prompt alıp metin, ses, görsel veya video oluşturabilir. Bir yoruma olumlu etiketi vermek sınıflandırma, o yoruma yanıt yazmak üretimdir."
+      ]
+    },
+    {
+      "id": "APSC123-20",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Next-token prediction",
+        "Token bir kelimenin parçası da olabilir. Model önceki bağlama göre sıradaki tokenların olasılıklarını hesaplar. Seçilen token yeni bağlama katılır ve işlem tekrarlanır."
+      ]
+    },
+    {
+      "id": "APSC123-21",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Pre-training ve post-training",
+        "Ön eğitim geniş veriden dil örüntülerini öğretir. Sonraki eğitim talimat izleme ve yanıt davranışını şekillendirir. İnsan geri bildirimi kullanılabilir."
+      ]
+    },
+    {
+      "id": "APSC123-22",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Hallucination nedir?",
+        "Model gerçekte var olmayan bir makaleyi akıcı biçimde anlatabilir. Kaynak başlığını ve iddiayı asıl belgede doğrula."
+      ]
+    },
+    {
+      "id": "APSC123-23",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Context window ve knowledge cutoff",
+        "Context window aynı anda işlenebilen içerik miktarıdır. Knowledge cutoff eğitim bilgisinin zaman sınırıdır. Uzun belge ve güncel bilgi farklı sorunlardır."
+      ]
+    },
+    {
+      "id": "APSC123-24",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "10 · The Generative AI Moment",
+        "Fresh-graduate test",
+        "Kurumu tanımayan, internetsiz yeni bir mezun verilen bilgilerle görevi yapabilir mi? Eksik kurum bilgisini veya gerekli belgeyi isteme ekle."
+      ]
+    },
+    {
+      "id": "APSC123-25",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "Writing, reading ve chatting",
+        "Kısa talimattan rapor taslağı üretmek writing, uzun rapordan özet çıkarmak reading, karşılıklı soru ve cevapla ilerlemek chatting."
+      ]
+    },
+    {
+      "id": "APSC123-26",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "İyi bir promptun beş bileşeni",
+        "Task, context, audience, format, tone. Örnek — Bu deney notlarını ilk kez ağ dersi alan öğrencilere sade bir dille beş maddede özetle."
+      ]
+    },
+    {
+      "id": "APSC123-27",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "Iterative prompting",
+        "İlk taslağı incele. Eksik koşulu açıkça ekleyip yeniden dene. Örneğin ikinci turda her kavramın yanına tek örnek iste."
+      ]
+    },
+    {
+      "id": "APSC123-28",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "Özet için hangi üç ayar verilir?",
+        "Length, audience ve purpose. Çok uzun belgeleri bölümlere ayır, bölüm özetlerini birleştir ve kritik sayıları kaynakla karşılaştır."
+      ]
+    },
+    {
+      "id": "APSC123-29",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "Classification nasıl sınanır?",
+        "İzin verilen etiketleri ve çıktı biçimini belirt. Dersteki öneri önce 20 etiketli örnekte sonuçları karşılaştırmak ve hataları incelemektir."
+      ]
+    },
+    {
+      "id": "APSC123-30",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "11 · Writing with Generative AI",
+        "Chatbot nasıl özelleştirilir?",
+        "Talimatlar rolü belirler, kaynak belgeler yanıtı destekler, sistem bağlantıları işlem yapmayı sağlar. Yetkiyi önce denemede, sonra insan denetimiyle artır."
+      ]
+    },
+    {
+      "id": "APSC123-31",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Chatbot, script ve agent farkı",
+        "Chatbot yanıt üretir. Script önceden yazılmış adımları izler. Agent bir hedef için araç seçer, sonucu gözlemler ve sonraki adımı uyarlar."
+      ]
+    },
+    {
+      "id": "APSC123-32",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Agent’ın dört bileşeni",
+        "Model karar verir. Tools işlem yapar. Memory gereken bilgiyi taşır. Sınırları olan loop görevi sürdürür veya durdurur."
+      ]
+    },
+    {
+      "id": "APSC123-33",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Agent loop hangi sırayla ilerler?",
+        "Hedefi değerlendir → eylem seç → aracı çalıştır → sonucu gözlemle → tamamlandı mı kontrol et. Gerekirse yeni bir adımla devam et."
+      ]
+    },
+    {
+      "id": "APSC123-34",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Tool nedir?",
+        "Modelin çağırabildiği belirli bir işlevdir. Takvimi okumak ve etkinlik oluşturmak ayrı araçlar olabilir. Okuma ve yazma izinleri farklıdır."
+      ]
+    },
+    {
+      "id": "APSC123-35",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Kodlama neden agent’lara uygun?",
+        "Çıktı metin biçimindedir, testlerle denetlenebilir, değişiklikler geri alınabilir ve geri bildirim hızlıdır. Bu dört özellik hatayı bulmayı kolaylaştırır."
+      ]
+    },
+    {
+      "id": "APSC123-36",
+      "course": "APSC123 · AI Awareness",
+      "card": [
+        "12 · What Is an AI Agent?",
+        "Ne zaman insan onayı gerekir?",
+        "Hata maliyeti yüksekse veya işlem geri alınamıyorsa onay noktası koy. E-posta taslağını hazırlamak ve göndermek farklı yetkiler gerektirir."
       ]
     }
   ]
