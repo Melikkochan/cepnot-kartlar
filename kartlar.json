@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "ISYE431-1",
@@ -360,6 +360,195 @@
         "DHCP",
         "Hangi taraf hangi DORA mesajını gönderir?",
         "İstemci Discover ve Request gönderir. DHCP sunucusu Offer ve ACK gönderir."
+      ]
+    },
+    {
+      "id": "CMPE415-20",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL · Sabitler ve ilişkiler",
+        "Ali likes AI.",
+        "Likes(Ali, AI)\n\nAli ve AI belli. Bu yüzden değişkene veya niceleyiciye gerek yok."
+      ]
+    },
+    {
+      "id": "CMPE415-21",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL · Sabitler ve ilişkiler",
+        "Ahmet teaches CPE415.",
+        "Teaches(Ahmet, CPE415)\n\nİlk yere dersi veren kişi, ikinci yere ders gelir."
+      ]
+    },
+    {
+      "id": "CMPE415-22",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL · Sabitler ve ilişkiler",
+        "Ayşe respects Ali.",
+        "Respects(Ayşe, Ali)\n\nSaygı duyan Ayşe. Respects(Ali, Ayşe) yazarsan anlam tersine döner."
+      ]
+    },
+    {
+      "id": "CMPE415-23",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL · Sabitler ve ilişkiler",
+        "Ali does not like exams.",
+        "¬Likes(Ali, Exams)\n\nDers örneğindeki gibi Exams tek bir sabit. ¬ işareti Likes ifadesini olumsuz yapar."
+      ]
+    },
+    {
+      "id": "CMPE415-24",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL · Sabitler ve ilişkiler",
+        "Ali’s father is a doctor.",
+        "Doctor(FatherOf(Ali))\n\nİçten dışa oku. FatherOf(Ali) bir kişiyi gösterir. Doctor o kişinin özelliğidir."
+      ]
+    },
+    {
+      "id": "CMPE415-25",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "Every student respects Ahmet.",
+        "∀x (Student(x) ⇒ Respects(x, Ahmet))\n\nÖğrenciler değişebilir, Ahmet sabit kalır."
+      ]
+    },
+    {
+      "id": "CMPE415-26",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "Some teachers do not like exams.",
+        "∃x (Teacher(x) ∧ ¬Likes(x, Exams))\n\nEn az bir öğretmen var. Olumsuzluk yalnızca Likes üzerinde."
+      ]
+    },
+    {
+      "id": "CMPE415-27",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "No student likes mathematics.",
+        "¬∃x (Student(x) ∧ Likes(x, Mathematics))\n\nMatematiği seven bir öğrenci yok. ¬ işaretini ∃ önüne koy."
+      ]
+    },
+    {
+      "id": "CMPE415-28",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "No cat is a dog.",
+        "¬∃x (Cat(x) ∧ Dog(x))\n\nEşdeğer yazım ∀x (Cat(x) ⇒ ¬Dog(x)). İki özellik aynı x için sınanıyor."
+      ]
+    },
+    {
+      "id": "CMPE415-29",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "Every student who studies passes AI.",
+        "∀x ((Student(x) ∧ Studies(x)) ⇒ Passes(x, AI))\n\nİki şartı önce ∧ ile birleştir. İkisi de doğruysa sonuç geçerli."
+      ]
+    },
+    {
+      "id": "CMPE415-30",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "Some students in the AI class do not like logic.",
+        "∃x (Student(x) ∧ Takes(x, AI) ∧ ¬Likes(x, Logic))\n\nÜç koşul da aynı öğrenciye ait."
+      ]
+    },
+    {
+      "id": "CMPE415-31",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "Every student has a favourite course.",
+        "∀x (Student(x) ⇒ ∃y (Course(y) ∧ Favourite(x, y)))\n\nx öğrenci, y ders. Her öğrencinin favorisi farklı olabilir."
+      ]
+    },
+    {
+      "id": "CMPE415-32",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "İngilizce → FOL",
+        "There is a teacher whom every student respects.",
+        "∃x (Teacher(x) ∧ ∀y (Student(y) ⇒ Respects(y, x)))\n\nSaygı duyan y, saygı duyulan x. Tüm öğrenciler aynı öğretmene saygı duyuyor."
+      ]
+    },
+    {
+      "id": "CMPE415-33",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "∀x (Bird(x) ⇒ Animal(x))",
+        "Every bird is an animal.\n\nHer kuş bir hayvandır."
+      ]
+    },
+    {
+      "id": "CMPE415-34",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "∃x (Student(x) ∧ ¬Happy(x))",
+        "Some students are not happy.\n\nEn az bir öğrenci mutlu değil."
+      ]
+    },
+    {
+      "id": "CMPE415-35",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "¬∃x (Doctor(x) ∧ Lazy(x))",
+        "No doctor is lazy.\n\nHiçbir doktor tembel değildir. No tek başına yeterli."
+      ]
+    },
+    {
+      "id": "CMPE415-36",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "¬∀x (Doctor(x) ⇒ Lazy(x))",
+        "Not all doctors are lazy.\n\nEn az bir doktor tembel değil. Diğerleri hakkında kesin bilgi yok."
+      ]
+    },
+    {
+      "id": "CMPE415-37",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "∀x (Person(x) ⇒ ∃y Mother(y, x))",
+        "Every person has a mother.\n\nMother(y, x) ifadesinde y, x’in annesidir."
+      ]
+    },
+    {
+      "id": "CMPE415-38",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "∀x (Student(x) ⇒ ∃y (Course(y) ∧ Takes(x, y)))",
+        "Every student takes at least one course.\n\nDersler öğrenciden öğrenciye değişebilir."
+      ]
+    },
+    {
+      "id": "CMPE415-39",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "∃x (Course(x) ∧ ∀y (Student(y) ⇒ Takes(y, x)))",
+        "There is a course that every student takes.\n\nHerkesin aldığı ortak bir ders var. Takes içinde öğrenci önce yazılır."
+      ]
+    },
+    {
+      "id": "CMPE415-40",
+      "course": "CMPE415 · Yapay Zekâ",
+      "card": [
+        "FOL → İngilizce",
+        "Teaches(Ahmet, CPE415) ∧ ∀x (Takes(x, CPE415) ⇒ Respects(x, Ahmet))",
+        "Ahmet teaches CPE415, and everyone who takes CPE415 respects Ahmet.\n\nÖnce sabitlerle kurulan cümleyi çevir. ∧ için and kullanıp genel kuralı ekle."
       ]
     }
   ]
